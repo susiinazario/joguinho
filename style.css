@@ -1,0 +1,27 @@
+
+body {
+    background-color: #102c35;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #f5d76e;
+}
+
+canvas {
+    background: linear-gradient(#80c9d5, #286b79);
+    border: 3px solid white;
+    display: block;
+    margin: 20px auto;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #f5d76e;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
